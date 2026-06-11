@@ -1,0 +1,11 @@
+streamlit
+chromadb
+pymupdf
+sentence-transformers
+rank-bm25
+transformers
+torch
+accelerate
+sentencepiece
+protobuf
+torchvision
